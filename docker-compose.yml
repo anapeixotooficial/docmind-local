@@ -1,0 +1,12 @@
+services:
+  docmind-local:
+    build: .
+    container_name: docmind-local
+    ports:
+      - "3080:3080"
+    environment:
+      - HOST=0.0.0.0
+      - PORT=3080
+      - LLM_PROVIDER=mock
+      - RETRIEVAL_THRESHOLD=0.30
+    restart: unless-stopped

@@ -1,0 +1,40 @@
+{
+  "name": "docmind-local",
+  "version": "0.1.0",
+  "description": "Offline grounded RAG study assistant with exact page citations, anti-hallucination evals, and flashcards.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "Ana Peixoto",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src scripts tests",
+    "test": "vitest run",
+    "eval": "tsx scripts/eval-citations.ts",
+    "docs:manual": "tsx scripts/build-manual.ts",
+    "docs:tcc": "tsx scripts/build-tcc.ts",
+    "docs:pptx": "tsx scripts/build-pptx.ts",
+    "docs:all": "tsx scripts/build-manual.ts && tsx scripts/build-tcc.ts && tsx scripts/build-pptx.ts"
+  },
+  "dependencies": {
+    "fastify": "^5.2.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "@types/node": "^22.13.10",
+    "docx": "^9.2.0",
+    "eslint": "^9.22.0",
+    "marked": "^15.0.7",
+    "pptxgenjs": "^3.12.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "typescript-eslint": "^8.26.1",
+    "vitest": "^3.0.8"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

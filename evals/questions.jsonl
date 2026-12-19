@@ -1,0 +1,20 @@
+{"id":"q01","question":"Quais são as sete camadas lógicas do Modelo OSI padronizado pela ISO?","answerable":true,"expectedDocId":"redes-computadores","expectedPage":1}
+{"id":"q02","question":"O que faz a Camada de Enlace de Dados em relação a quadros, endereços MAC e CRC?","answerable":true,"expectedDocId":"redes-computadores","expectedPage":1}
+{"id":"q03","question":"Quantos bits possuem os endereços IPv4 e IPv6 na Camada de Rede?","answerable":true,"expectedDocId":"redes-computadores","expectedPage":2}
+{"id":"q04","question":"Quantos endereços utilizáveis existem em uma sub-rede CIDR /24?","answerable":true,"expectedDocId":"redes-computadores","expectedPage":2}
+{"id":"q05","question":"Como funciona o aperto de mão em três vias (three-way handshake) no protocolo TCP?","answerable":true,"expectedDocId":"redes-computadores","expectedPage":3}
+{"id":"q06","question":"Qual o tamanho do cabeçalho do protocolo UDP e em quais aplicações ele é usado?","answerable":true,"expectedDocId":"redes-computadores","expectedPage":3}
+{"id":"q07","question":"Quais são os principais tipos de registros DNS como A, AAAA, CNAME e MX?","answerable":true,"expectedDocId":"redes-computadores","expectedPage":4}
+{"id":"q08","question":"Qual a diferença entre os protocolos de roteamento OSPF, RIP e BGP?","answerable":true,"expectedDocId":"redes-computadores","expectedPage":5}
+{"id":"q09","question":"Como um firewall de inspeção de estado (stateful firewall) filtra o tráfego de rede?","answerable":true,"expectedDocId":"redes-computadores","expectedPage":6}
+{"id":"q10","question":"Quais são os quatro princípios da sigla POUR nas diretrizes WCAG?","answerable":true,"expectedDocId":"acessibilidade-wcag","expectedPage":1}
+{"id":"q11","question":"Qual a razão de contraste mínima exigida pela WCAG 2.2 nível AA para texto normal e texto grande?","answerable":true,"expectedDocId":"acessibilidade-wcag","expectedPage":2}
+{"id":"q12","question":"O que é armadilha de teclado (keyboard trap) e qual o tamanho mínimo de alvo no critério 2.5.8 da WCAG 2.2?","answerable":true,"expectedDocId":"acessibilidade-wcag","expectedPage":3}
+{"id":"q13","question":"O que proíbe o critério 3.3.8 de Autenticação Acessível na WCAG 2.2?","answerable":true,"expectedDocId":"acessibilidade-wcag","expectedPage":4}
+{"id":"q14","question":"Qual é a primeira regra do WAI-ARIA e como funcionam aria-live polite e assertive?","answerable":true,"expectedDocId":"acessibilidade-wcag","expectedPage":5}
+{"id":"q15","question":"O que determina o artigo 63 da Lei Brasileira de Inclusão (Lei 13.146/2015) sobre sítios da internet?","answerable":true,"expectedDocId":"acessibilidade-wcag","expectedPage":6}
+{"id":"q16","question":"Qual é a receita tradicional de bolo de cenoura com cobertura de chocolate?","answerable":false,"expectedDocId":null,"expectedPage":null}
+{"id":"q17","question":"Quem foi o artilheiro da Copa do Mundo de futebol realizada na França em 1998?","answerable":false,"expectedDocId":null,"expectedPage":null}
+{"id":"q18","question":"Qual é a aceleração da gravidade na superfície do planeta Marte em metros por segundo ao quadrado?","answerable":false,"expectedDocId":null,"expectedPage":null}
+{"id":"q19","question":"Em que ano Machado de Assis publicou o romance Dom Casmurro no Rio de Janeiro?","answerable":false,"expectedDocId":null,"expectedPage":null}
+{"id":"q20","question":"Quantos ossos compõem o esqueleto humano adulto segundo a anatomia clássica?","answerable":false,"expectedDocId":null,"expectedPage":null}
